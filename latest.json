@@ -1,21 +1,21 @@
 {
-  "date": "2026-11-06",
+  "date": "2026-11-22",
   "files": {
     "darwin-arm64": {
-      "sha256": "16e14a8c6e30389fcf31a204ffdee05f3aaf7d4dc0c282370e282c9a72c1fc29",
-      "size": 38281937,
-      "url": "https://github.com/koja-lang/koja/releases/download/v0.20.1/koja-v0.20.1-darwin-arm64.tar.gz"
+      "sha256": "5392d5b2e0c21dbbf6bf43f13a23dfb00932f2ed09df1014d195d5e3a35f3a38",
+      "size": 38325289,
+      "url": "https://github.com/koja-lang/koja/releases/download/v0.21.0/koja-v0.21.0-darwin-arm64.tar.gz"
     },
     "linux-arm64": {
-      "sha256": "d9f241e64aa557b1e883369c8e85794f96463b3d6e9b1e961a06174d54f91b50",
-      "size": 50602872,
-      "url": "https://github.com/koja-lang/koja/releases/download/v0.20.1/koja-v0.20.1-linux-arm64.tar.gz"
+      "sha256": "db3af2c0d1350b5bbf3cb7b321921be175f819c440d7e1052ea9c58dadb0b665",
+      "size": 50655864,
+      "url": "https://github.com/koja-lang/koja/releases/download/v0.21.0/koja-v0.21.0-linux-arm64.tar.gz"
     },
     "linux-x86_64": {
-      "sha256": "d37752468e60685bf1047af10fc116d6d254d41c187abb31ebcaa52d0879af55",
-      "size": 52712874,
-      "url": "https://github.com/koja-lang/koja/releases/download/v0.20.1/koja-v0.20.1-linux-x86_64.tar.gz"
+      "sha256": "693b2c1af838c8fce5a89cfebc2221447983c89a9fb488553b01f8a601fe13b4",
+      "size": 52756203,
+      "url": "https://github.com/koja-lang/koja/releases/download/v0.21.0/koja-v0.21.0-linux-x86_64.tar.gz"
     }
   },
-  "version": "0.20.1"
+  "version": "0.21.0"
 }
